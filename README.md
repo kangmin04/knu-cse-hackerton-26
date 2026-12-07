@@ -4,9 +4,11 @@
 
 # chalkdrop
 
+🏆 ***2026 경북대학교 컴퓨터학부 해커톤 대상 수상작**
+
 **찍고, 끌어서, 노트에 놓으세요.**
 수업 중에 찍은 판서 사진을 시간표에 맞춰 과목별로 나누고, AI로 글자 · 수식 · 코드 카드로 바꿔 주는 iPad 앱입니다.
-2026 경북대학교 컴퓨터학부 해커톤(주제: 컴퓨터학부 학생에게 필요한 서비스) 출품작입니다.
+주제: 컴퓨터학부 학생에게 필요한 서비스
 
 ![Swift](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-iPadOS_27.2+-0D96F6?logo=apple&logoColor=white)
